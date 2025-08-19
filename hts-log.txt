@@ -1,0 +1,86 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 18 Aug 2025 23:16:39 at http://clonedualinfor.local/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt, en, *" http://clonedualinfor.local/ -O1 "C:\Users\HP\Desktop\Deploy2\Dualinfor-Portifolio" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:36:00	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-controlo-de-acessos (from clonedualinfor.local/)
+23:53:37	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-home/card4.png (from clonedualinfor.local/)
+23:53:54	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-videovigilancia/ (from clonedualinfor.local/)
+23:55:57	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-home/maos.png (from clonedualinfor.local/)
+23:56:03	Error: 	"Not Found" (404) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/css/img/header2.png (from clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/css/assistencia-tecnica.css?ver=1.0.0)
+23:56:03	Error: 	"Not Found" (404) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/css/img/header.png (from clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/css/assistencia-tecnica.css?ver=1.0.0)
+23:56:03	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-json/wp/v2/pages/48 (from clonedualinfor.local/pagina-produtos/)
+23:56:05	Warning: 	Moved Permanently for clonedualinfor.local/?p=48
+23:56:05	Warning: 	File has moved from clonedualinfor.local/?p=48 to http://clonedualinfor.local/pagina-produtos/
+23:56:05	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-produtos/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-produtos/)
+23:58:14	Warning: 	Moved Permanently for clonedualinfor.local/?p=21
+23:58:14	Warning: 	File has moved from clonedualinfor.local/?p=21 to http://clonedualinfor.local/pagina-impressoras-e-multifuncoes/
+23:58:14	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-impressoras-e-multifuncoes/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-impressoras-e-multifuncoes/)
+23:58:14	Warning: 	Moved Permanently for clonedualinfor.local/?p=9
+23:58:14	Warning: 	File has moved from clonedualinfor.local/?p=9 to http://clonedualinfor.local/pagina-energia-renovaveis/
+23:58:14	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-energia-renovaveis/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-energia-renovaveis/)
+23:58:14	Warning: 	Moved Permanently for clonedualinfor.local/?p=15
+23:58:14	Warning: 	File has moved from clonedualinfor.local/?p=15 to http://clonedualinfor.local/pagina-solucoes-visuais/
+23:58:14	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-solucoes-visuais/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-solucoes-visuais/)
+23:59:51	Warning: 	Moved Permanently for clonedualinfor.local/?p=34
+23:59:51	Warning: 	File has moved from clonedualinfor.local/?p=34 to http://clonedualinfor.local/pagina-videvigilancia/
+23:59:51	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-videvigilancia/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-videvigilancia/)
+23:59:51	Warning: 	Moved Permanently for clonedualinfor.local/?p=17
+23:59:51	Warning: 	File has moved from clonedualinfor.local/?p=17 to http://clonedualinfor.local/pagina-redes-e-computing/
+23:59:51	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-redes-e-computing/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-redes-e-computing/)
+23:59:51	Warning: 	Moved Permanently for clonedualinfor.local/?p=13
+23:59:51	Warning: 	File has moved from clonedualinfor.local/?p=13 to http://clonedualinfor.local/pagina-faturacao/
+23:59:51	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-faturacao/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-faturacao/)
+23:59:51	Error: 	"Not Found" (404) at link clonedualinfor.local/paginas-redes-e-computing/ (from clonedualinfor.local/pagina-faturacao/)
+23:59:51	Warning: 	Moved Permanently for clonedualinfor.local/?p=11
+23:59:51	Warning: 	File has moved from clonedualinfor.local/?p=11 to http://clonedualinfor.local/pagina-gavetas-inteligentes/
+23:59:52	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-gavetas-inteligentes/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-gavetas-inteligentes/)
+23:59:52	Warning: 	Moved Permanently for clonedualinfor.local/?p=50
+23:59:52	Warning: 	File has moved from clonedualinfor.local/?p=50 to http://clonedualinfor.local/pagina-servicos-e-solucoes/
+23:59:52	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-servicos-e-solucoes/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-servicos-e-solucoes/)
+00:02:14	Warning: 	Moved Permanently for clonedualinfor.local/?p=44
+00:02:14	Warning: 	File has moved from clonedualinfor.local/?p=44 to http://clonedualinfor.local/pagina-assistencia-tecnica/
+00:02:14	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-assistencia-tecnica/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-assistencia-tecnica/)
+00:02:14	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-assistenciatecnica/redes.png (from clonedualinfor.local/pagina-assistencia-tecnica/)
+00:02:19	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-assistenciatecnica/equipamentos.png (from clonedualinfor.local/pagina-assistencia-tecnica/)
+00:04:02	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-assistenciatecnica/solucoesciberseguranca.png (from clonedualinfor.local/pagina-assistencia-tecnica/)
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/?p=36
+00:04:10	Warning: 	File has moved from clonedualinfor.local/?p=36 to http://clonedualinfor.local/pagina-ciberseguranca/
+00:04:10	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-ciberseguranca/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-ciberseguranca/)
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/?p=7
+00:04:10	Warning: 	File has moved from clonedualinfor.local/?p=7 to http://clonedualinfor.local/pagina-consultadoria/
+00:04:10	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-consultadoria/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-consultadoria/)
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/?p=56
+00:04:10	Warning: 	File has moved from clonedualinfor.local/?p=56 to http://clonedualinfor.local/pagina-sobre-nos/
+00:04:10	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-sobre-nos/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-sobre-nos/)
+00:04:10	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-energias-renovaveis/ (from clonedualinfor.local/pagina-sobre-nos/)
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/pagina-sobre-nos/pagina-bilhetica/
+00:04:10	Warning: 	File has moved from clonedualinfor.local/pagina-sobre-nos/pagina-bilhetica/ to http://clonedualinfor.local/pagina-bilhetica/
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/?p=52
+00:04:10	Warning: 	File has moved from clonedualinfor.local/?p=52 to http://clonedualinfor.local/pagina-noticias/
+00:04:10	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-noticias/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-noticias/)
+00:04:10	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-noticias/image4.png (from clonedualinfor.local/pagina-noticias/)
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/?p=25
+00:04:10	Warning: 	File has moved from clonedualinfor.local/?p=25 to http://clonedualinfor.local/pagina-solucoes-documentais/
+00:04:10	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-solucoes-documentais/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-solucoes-documentais/)
+00:04:10	Warning: 	Moved Permanently for clonedualinfor.local/?p=23
+00:04:10	Warning: 	File has moved from clonedualinfor.local/?p=23 to http://clonedualinfor.local/pagina-design-e-imagem/
+00:04:11	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-design-e-imagem/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-design-e-imagem/)
+00:04:11	Warning: 	Moved Permanently for clonedualinfor.local/?p=32
+00:04:11	Warning: 	File has moved from clonedualinfor.local/?p=32 to http://clonedualinfor.local/pagina-xopvision/
+00:04:11	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-xopvision/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-xopvision/)
+00:04:11	Warning: 	Moved Permanently for clonedualinfor.local/?p=27
+00:04:11	Warning: 	File has moved from clonedualinfor.local/?p=27 to http://clonedualinfor.local/pagina-gestao-fila-de-espera/
+00:04:11	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-gestao-fila-de-espera/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-gestao-fila-de-espera/)
+00:04:11	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-json/wp/v2/pages/30 (from clonedualinfor.local/pagina-bilhetica/)
+00:04:12	Warning: 	Moved Permanently for clonedualinfor.local/?p=30
+00:04:12	Warning: 	File has moved from clonedualinfor.local/?p=30 to http://clonedualinfor.local/pagina-bilhetica/
+00:04:12	Error: 	"Not Found" (404) at link clonedualinfor.local/pagina-bilhetica/pagina-controlo-de-acessos (from clonedualinfor.local/pagina-bilhetica/)
+00:04:35	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-bilhetica/herosecondary.png (from clonedualinfor.local/pagina-bilhetica/)
+00:05:04	Warning: 	Retry after error -4 (No data (connection closed)) at link clonedualinfor.local/wp-content/themes/dualinfor-theme/assets/img/img-noticias/image4.png (from clonedualinfor.local/pagina-noticias/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 48 minutes 35 seconds : 507 links scanned, 451 files written (73301191 bytes overall) [71796446 bytes received at 24629 bytes/sec], 3338403 bytes transferred using HTTP compression in 290 files, ratio 23%, 3.6 requests per connection
+(25 errors, 50 warnings, 0 messages)
