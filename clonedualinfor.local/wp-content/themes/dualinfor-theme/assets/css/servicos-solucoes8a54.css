@@ -78,7 +78,7 @@
 
 .btn-secondary {
   background: transparent;
-  color: #9A2686;
+  color: #9A2686 !important;
   padding: 0.875rem 0.5rem;
   border: 2px solid #9A2686;
   border-radius: 25px;
@@ -90,7 +90,7 @@
 
 .btn-secondary:hover {
   background: #9A2686;
-  color: white;
+  color: white !important;
   transform: translateY(-2px);
 }
 
