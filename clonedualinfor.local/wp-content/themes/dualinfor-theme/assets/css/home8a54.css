@@ -65,10 +65,10 @@
   transform: translateY(-2px);
 }
 
-.btn-secondary {
+.btn-secondary-home {
   background: transparent;
   color: white !important;
-  padding: 0.875rem 2rem;
+  padding: 0.860rem 1rem;
   border: 2px solid white;
   border-radius: 25px;
   font-weight: 600;
@@ -76,7 +76,7 @@
   transition: all 0.3s;
 }
 
-.btn-secondary:hover {
+.btn-secondary-home:hover {
   background: rgba(255, 255, 255, 0.3);
 }
 
